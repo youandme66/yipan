@@ -1,0 +1,11 @@
+node_modules
+dist
+out
+.DS_Store
+.eslintcache
+*.log*
+
+*.sqlite*
+*.db
+.env*
+*模拟账本*.json
